@@ -148,7 +148,6 @@ def menu_principal():
         print("5. Relatório de vendas")
         print("0. Sair")
         print("==================================")
-                # Adicione essa linha no menu_principal, antes do input
         print(f"Total de vendas no sistema: {Venda.get_quantidade_vendas()}")
         opcao = input("Escolha uma opção: ")
         
